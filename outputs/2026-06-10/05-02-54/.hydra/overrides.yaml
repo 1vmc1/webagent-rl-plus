@@ -1,0 +1,10 @@
+- run_name=no_hier_s2
+- n_parallel_envs=1
+- ppo.total_env_steps=50000
+- curriculum.db_path=outputs/curr_no_hier_s2.db
+- llm.model_name=/models/Qwen2.5-7B-Instruct
+- seed=2
+- use_curriculum=true
+- use_reward_fusion=true
+- use_hierarchy=false
+- use_llm=false

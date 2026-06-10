@@ -1,0 +1,7 @@
+- use_curriculum=true
+- use_reward_fusion=true
+- use_hierarchy=true
+- use_llm=true
+- seed=42
+- run_name=full_v13_sft
+- sft_checkpoint=outputs/sft_deberta.pt

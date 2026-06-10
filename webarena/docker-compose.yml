@@ -1,0 +1,105 @@
+# webarena/docker-compose.yml
+services:
+
+  webarena-cms:
+    image: shopping_admin_final_0719
+    container_name: webarena-cms
+    ports:
+      - "7780:80"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:80/"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 60s
+    restart: unless-stopped
+    networks:
+      - webagent_net
+
+  cms-init:
+    image: shopping_admin_final_0719
+    container_name: webarena-cms-init
+    depends_on:
+      webarena-cms:
+        condition: service_healthy
+    network_mode: "service:webarena-cms"
+    entrypoint: ["bash", "-c"]
+    command:
+      - |
+        echo "[cms-init] Patching Magento base URL..."
+        cd /var/www/magento2
+        php bin/magento setup:store-config:set --base-url="http://webarena-cms"
+        mysql -u magentouser -pMyPassword magentodb -e "
+          UPDATE core_config_data SET value='http://webarena-cms/' WHERE path='web/unsecure/base_url';
+          UPDATE core_config_data SET value='http://webarena-cms/' WHERE path='web/secure/base_url';
+        "
+        php bin/magento cache:flush
+        echo "[cms-init] Done!"
+    restart: "no"
+
+  agent:
+    build:
+      context: ..
+      dockerfile: webarena/Dockerfile
+    container_name: webagent_webarena
+    depends_on:
+      webarena-cms:
+        condition: service_healthy
+      cms-init:
+        condition: service_completed_successfully
+    working_dir: /workspace/webagent_rl_plus/webarena
+    environment:
+      - PYTHONPATH=/workspace
+      - PYTHONUNBUFFERED=1
+      - CUDA_VISIBLE_DEVICES=0
+      # БЕЗ :80 — браузер нормализует порт 80, BrowserGym сравнивает строки
+      - SHOPPING=http://webarena-cms
+      - SHOPPING_ADMIN=http://webarena-cms/admin
+      - CMS=http://webarena-cms
+      - WA_SHOPPING=http://webarena-cms
+      - WA_SHOPPING_ADMIN=http://webarena-cms/admin
+      - WA_REDDIT=http://webarena-cms
+      - WA_GITLAB=http://webarena-cms
+      - WA_MAP=http://webarena-cms
+      - WA_WIKIPEDIA=http://webarena-cms
+      - WA_HOMEPAGE=http://webarena-cms
+      - GITLAB=http://webarena-cms
+      - REDDIT=http://webarena-cms
+      - MAP=http://webarena-cms
+      - WIKIPEDIA=http://webarena-cms
+      - HOMEPAGE=http://webarena-cms
+      - ENABLE_VNC=false
+    volumes:
+      - ..:/workspace/webagent_rl_plus
+      - ./checkpoints:/workspace/webagent_rl_plus/webarena/checkpoints
+      - ./outputs:/workspace/webagent_rl_plus/webarena/outputs
+      - //c/DIPLOM/models:/models
+    ports:
+      - "5901:5900"
+      - "6081:6080"
+    command: >
+      bash -c "python train_webarena.py
+      --config-path /workspace/webagent_rl_plus/webarena/config
+      --config-name webarena
+      seed=1
+      +run_name=webarena_shopping_10k
+      use_llm=true
+      llm.model_name=/models/Qwen3-8B
+      llm.attn_implementation=eager
+      ppo.total_env_steps=10000
+      ppo.checkpoint_every_n_iters=50
+      logging.log_every_n_iters=5"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    networks:
+      - webagent_net
+    restart: on-failure
+
+networks:
+  webagent_net:
+    driver: bridge

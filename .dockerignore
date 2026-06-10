@@ -1,0 +1,14 @@
+# .dockerignore
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.git/
+.gitignore
+*.egg-info/
+outputs/
+checkpoints/
+curriculum.db
+*.log
+.env
+wandb/

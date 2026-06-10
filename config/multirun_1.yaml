@@ -1,0 +1,105 @@
+# config/multirun.yaml
+# WebAgent-RL+ — конфиг для многосидных прогонов
+# Ключевые изменения vs default.yaml:
+#   - rollout_size: 32  (быстрее итерации, лучше для коротких задач MiniWob++)
+#   - ppo_epochs: 1     (стандарт для онлайн PPO, меньше риск переобучения на роллауте)
+#   - n_parallel_envs: 4 (4 браузера параллельно — ~4x ускорение сбора данных)
+#   - mini_batch_size: 32 (под rollout_size=32)
+#   - total_env_steps: 50000 (одинаково для Full и абляций — честное сравнение)
+#   - log_every_n_iters: 1 (каждую итерацию в CSV — детальные кривые)
+
+# ─── Воспроизводимость ────────────────────────────────────────────────────────
+seed: 42          # переопределяется из CLI: seed=1 / seed=2 / seed=3
+run_name: null    # переопределяется из CLI: run_name=full_s1
+                  # если null — генерируется автоматически из флагов конфига
+sft_checkpoint:    null    # путь к SFT чекпоинту, null = с нуля
+use_curriculum:    true
+use_reward_fusion: true
+use_hierarchy:     true
+
+# ─── LLM-планер ───────────────────────────────────────────────────────────────
+use_llm: true
+llm:
+  model_name: "/models/Qwen3-8B"
+  attn_implementation: "eager" 
+  dtype: "bfloat16"
+  device_map: "cuda:0"
+  max_new_tokens: 256
+  planner_call_freq: 5
+  kl_penalty_coeff: 0.05
+  prompt_cache_size: 64
+
+# ─── Браузерная среда ─────────────────────────────────────────────────────────
+env:
+  browser: "chromium"
+  headless: true
+  viewport_width: 1280
+  viewport_height: 720
+  max_steps_per_episode: 20   # MiniWob++ задачи короткие — 10 достаточно
+  dom_max_tokens: 512
+  dom_candidates_k: 64
+  screenshot_on_step: false
+  step_timeout_s: 10
+
+# ─── Параллелизм ──────────────────────────────────────────────────────────────
+# RTX 5060 Ti 16GB: LLM NF4 ~4GB + policy ~0.4GB = ~4.5GB занято
+# Свободно ~11GB RAM для браузеров
+# 4 параллельных Chromium × ~300MB RAM = ~1.2GB — комфортно
+n_parallel_envs: 1
+
+# ─── Вознаграждение ───────────────────────────────────────────────────────────
+reward:
+  w_orm: 0.5
+  w_dom: 0.3
+  w_waypoint: 0.2
+  penalty_repeat: -0.05
+  penalty_timeout: -0.2
+  waypoint_bonus: 0.1
+  orm_threshold_partial: 0.4
+  orm_threshold_full: 0.8
+
+# ─── Куррикулум ───────────────────────────────────────────────────────────────
+curriculum:
+  alpha: 0.4
+  beta: 0.4
+  gamma: 0.2
+  task_pool_size: 200
+  min_psucc_threshold: 0.05
+  max_psucc_threshold: 0.95
+  update_freq: 10
+  uncertainty_window: 20
+  db_path: "curriculum.db"
+
+# ─── PPO ─────────────────────────────────────────────────────────────────────
+ppo:
+  learning_rate: 3.0e-6         # было 3e-5, снижаем для стабильности
+  clip_epsilon: 0.2
+  gamma: 0.9
+  gae_lambda: 0.95
+  ppo_epochs: 3                  # было 1, больше обучения на роллауте
+  rollout_size: 128           # = n_parallel_envs × ~8 шагов — быстрые итерации
+  mini_batch_size: 32        # = rollout_size для одного прохода
+  entropy_coeff: 0.1        # высокая энтропия — поддерживаем исследование
+  entropy_coeff_end: 0.05
+  value_loss_coeff: 0.5
+  max_grad_norm: 0.5
+  total_env_steps: 50000     # одинаково для ВСЕХ конфигураций
+  checkpoint_every_n_iters: 100
+  checkpoint_dir: "checkpoints"
+
+# ─── Политика исполнителя ─────────────────────────────────────────────────────
+executor:
+  dom_embed_dim: 768
+  hidden_dim: 256
+  n_action_types: 4
+  dom_encoder_model: "microsoft/deberta-v3-small"
+  dom_encoder_device: "cuda:0"
+  encoder_mode: "simple" 
+
+# ─── Логирование ─────────────────────────────────────────────────────────────
+logging:
+  use_wandb: false
+  wandb_project: "webagent_rl_plus"
+  log_every_n_iters: 1      # каждую итерацию — для детальных кривых обучения
+  eval_every_n_iters: 50
+  eval_n_tasks: 50

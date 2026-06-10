@@ -1,0 +1,4750 @@
+{
+  "demos": [
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"no\" (bid=13)",
+            "[button] \"Ok\" (bid=15)",
+            "[button] \"submit\" (bid=17)",
+            "[textbox] (bid=19) [editable]",
+            "[textbox] (bid=21) [editable]"
+          ],
+          "subgoal_text": "Click the 'no' button.",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"no\" button.",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"submit\" (bid=12)",
+            "[textbox] (bid=16) [editable]",
+            "[button] \"cancel\" (bid=18)",
+            "[button] \"ok\" (bid=21)"
+          ],
+          "subgoal_text": "Click cancel button",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"cancel\" button.",
+      "action_history": [
+        "click(\"18\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"Yes\" (bid=13)",
+            "[textbox] (bid=16) [editable]"
+          ],
+          "subgoal_text": "Click Yes button",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"Yes\" button.",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=15) [editable]",
+            "[button] \"cancel\" (bid=17)",
+            "[button] \"submit\" (bid=19)"
+          ],
+          "subgoal_text": "Click submit button",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"submit\" button.",
+      "action_history": [
+        "click(\"19\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=13) [editable]",
+            "[textbox] (bid=16) [editable]",
+            "[button] \"Yes\" (bid=20)"
+          ],
+          "subgoal_text": "Click Yes button",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"Yes\" button.",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=13) [editable]",
+            "[button] \"Cancel\" (bid=15)",
+            "[button] \"next\" (bid=16)",
+            "[textbox] (bid=18) [editable]",
+            "[button] \"yes\" (bid=20)"
+          ],
+          "subgoal_text": "Click Cancel button",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"Cancel\" button.",
+      "action_history": [
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"previous\" (bid=12)",
+            "[button] \"okay\" (bid=14)",
+            "[textbox] (bid=15) [editable]",
+            "[button] \"No\" (bid=17)",
+            "[textbox] (bid=18) [editable]"
+          ],
+          "subgoal_text": "Click the 'okay' button",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"okay\" button.",
+      "action_history": [
+        "click(\"14\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"okay\" (bid=12)",
+            "[button] \"Submit\" (bid=13)",
+            "[textbox] (bid=16) [editable]",
+            "[button] \"Submit\" (bid=18)",
+            "[button] \"no\" (bid=21)"
+          ],
+          "subgoal_text": "Click the 'okay' button",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"okay\" button.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"no\" (bid=12)",
+            "[textbox] (bid=15) [editable]",
+            "[button] \"Cancel\" (bid=17)",
+            "[textbox] (bid=18) [editable]",
+            "[button] \"Ok\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'no' button.",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"no\" button.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"Previous\" (bid=12)",
+            "[textbox] (bid=14) [editable]",
+            "[textbox] (bid=17) [editable]",
+            "[button] \"Okay\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'Previous' button.",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"Previous\" button.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=13) [editable]",
+            "[button] \"no\" (bid=16)",
+            "[button] \"cancel\" (bid=18)"
+          ],
+          "subgoal_text": "Click cancel button",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"cancel\" button.",
+      "action_history": [
+        "click(\"18\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"previous\" (bid=12)",
+            "[button] \"Next\" (bid=15)",
+            "[textbox] (bid=19) [editable]",
+            "[button] \"Okay\" (bid=21)"
+          ],
+          "subgoal_text": "Click the 'Okay' button.",
+          "action_type": 0,
+          "element_idx": 3
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"Okay\" button.",
+      "action_history": [
+        "click(\"21\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"submit\" (bid=16)",
+            "[textbox] (bid=19) [editable]",
+            "[textbox] (bid=22) [editable]"
+          ],
+          "subgoal_text": "Click submit button",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"submit\" button.",
+      "action_history": [
+        "click(\"16\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"No\" (bid=12)",
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Yes\" (bid=17)",
+            "[button] \"previous\" (bid=19)"
+          ],
+          "subgoal_text": "Click the 'previous' button.",
+          "action_type": 0,
+          "element_idx": 3
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"previous\" button.",
+      "action_history": [
+        "click(\"19\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]",
+            "[textbox] (bid=14) [editable]",
+            "[textbox] (bid=17) [editable]",
+            "[button] \"submit\" (bid=20)",
+            "[button] \"yes\" (bid=21)"
+          ],
+          "subgoal_text": "Click the 'yes' button.",
+          "action_type": 0,
+          "element_idx": 4
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"yes\" button.",
+      "action_history": [
+        "click(\"21\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=13) [editable]",
+            "[button] \"Cancel\" (bid=17)",
+            "[button] \"ok\" (bid=19)"
+          ],
+          "subgoal_text": "Click Cancel button",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"Cancel\" button.",
+      "action_history": [
+        "click(\"17\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=13) [editable]",
+            "[textbox] (bid=18) [editable]",
+            "[button] \"yes\" (bid=21)"
+          ],
+          "subgoal_text": "Click the 'yes' button.",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"yes\" button.",
+      "action_history": [
+        "click(\"21\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]",
+            "[textbox] (bid=14) [editable]",
+            "[textbox] (bid=18) [editable]",
+            "[button] \"No\" (bid=20)",
+            "[button] \"Cancel\" (bid=22)"
+          ],
+          "subgoal_text": "Click Cancel button",
+          "action_type": 0,
+          "element_idx": 4
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"Cancel\" button.",
+      "action_history": [
+        "click(\"22\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]",
+            "[button] \"Previous\" (bid=14)",
+            "[textbox] (bid=17) [editable]",
+            "[textbox] (bid=20) [editable]",
+            "[button] \"cancel\" (bid=22)",
+            "[textbox] (bid=24) [editable]"
+          ],
+          "subgoal_text": "Click cancel button",
+          "action_type": 0,
+          "element_idx": 4
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"cancel\" button.",
+      "action_history": [
+        "click(\"22\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]",
+            "[textbox] (bid=15) [editable]",
+            "[textbox] (bid=20) [editable]",
+            "[button] \"Cancel\" (bid=22)"
+          ],
+          "subgoal_text": "Click Cancel button",
+          "action_type": 0,
+          "element_idx": 3
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"Cancel\" button.",
+      "action_history": [
+        "click(\"22\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"ok\" (bid=12)",
+            "[button] \"no\" (bid=15)",
+            "[button] \"Yes\" (bid=16)",
+            "[button] \"Next\" (bid=17)",
+            "[button] \"Okay\" (bid=18)"
+          ],
+          "subgoal_text": "Click the 'Okay' button.",
+          "action_type": 0,
+          "element_idx": 4
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"Okay\" button.",
+      "action_history": [
+        "click(\"18\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"Yes\" (bid=12)",
+            "[button] \"next\" (bid=13)",
+            "[textbox] (bid=16) [editable]",
+            "[button] \"ok\" (bid=19)",
+            "[textbox] (bid=20) [editable]"
+          ],
+          "subgoal_text": "Click the 'ok' button",
+          "action_type": 0,
+          "element_idx": 3
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"ok\" button.",
+      "action_history": [
+        "click(\"19\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"no\" (bid=12)",
+            "[button] \"yes\" (bid=13)",
+            "[textbox] (bid=17) [editable]",
+            "[button] \"Submit\" (bid=19)",
+            "[button] \"Ok\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'no' button.",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"no\" button.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]",
+            "[textbox] (bid=15) [editable]",
+            "[textbox] (bid=17) [editable]",
+            "[button] \"Next\" (bid=21)"
+          ],
+          "subgoal_text": "Click Next button",
+          "action_type": 0,
+          "element_idx": 3
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"Next\" button.",
+      "action_history": [
+        "click(\"21\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]",
+            "[button] \"Okay\" (bid=14)",
+            "[button] \"Yes\" (bid=18)"
+          ],
+          "subgoal_text": "Click Yes button",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"Yes\" button.",
+      "action_history": [
+        "click(\"18\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=13) [editable]",
+            "[button] \"cancel\" (bid=16)",
+            "[textbox] (bid=19) [editable]",
+            "[button] \"Next\" (bid=21)",
+            "[textbox] (bid=23) [editable]"
+          ],
+          "subgoal_text": "Click Next button",
+          "action_type": 0,
+          "element_idx": 3
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"Next\" button.",
+      "action_history": [
+        "click(\"21\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[textbox] (bid=17) [editable]",
+            "[textbox] (bid=20) [editable]",
+            "[button] \"cancel\" (bid=23)"
+          ],
+          "subgoal_text": "Click cancel button",
+          "action_type": 0,
+          "element_idx": 3
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"cancel\" button.",
+      "action_history": [
+        "click(\"23\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]",
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Cancel\" (bid=17)",
+            "[button] \"Okay\" (bid=19)",
+            "[button] \"submit\" (bid=21)"
+          ],
+          "subgoal_text": "Click Cancel button",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the \"Cancel\" button.",
+      "action_history": [
+        "click(\"17\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"Submit\" (bid=27)",
+            "[LabelText] (bid=17)",
+            "[LabelText] (bid=20)",
+            "[LabelText] (bid=23)",
+            "[checkbox] \"11LO\" (bid=18)",
+            "[checkbox] \"Nb\" (bid=21)",
+            "[checkbox] \"Ne\" (bid=24)"
+          ],
+          "subgoal_text": "Select checkbox for Nb",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Select Nb and click Submit.",
+      "action_history": [
+        "click(\"27\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"Submit\" (bid=33)",
+            "[LabelText] (bid=17)",
+            "[LabelText] (bid=20)",
+            "[LabelText] (bid=23)",
+            "[LabelText] (bid=26)",
+            "[LabelText] (bid=29)",
+            "[checkbox] \"UV\" (bid=18)",
+            "[checkbox] \"tp\" (bid=21)",
+            "[checkbox] \"bf\" (bid=24)",
+            "[checkbox] \"Neb\" (bid=27)",
+            "[checkbox] \"cp\" (bid=30)"
+          ],
+          "subgoal_text": "Select the checkbox for Neb and click Submit",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Select Neb and click Submit.",
+      "action_history": [
+        "click(\"33\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"Submit\" (bid=33)",
+            "[LabelText] (bid=17)",
+            "[LabelText] (bid=20)",
+            "[LabelText] (bid=23)",
+            "[LabelText] (bid=26)",
+            "[LabelText] (bid=29)",
+            "[checkbox] \"5Yxk7\" (bid=18)",
+            "[checkbox] \"zswEV\" (bid=21)",
+            "[checkbox] \"tCYOOL\" (bid=24)",
+            "[checkbox] \"Ai0b\" (bid=27)",
+            "[checkbox] \"VModLHH\" (bid=30)"
+          ],
+          "subgoal_text": "Select checkbox for tCYOOL and submit",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Select tCYOOL and click Submit.",
+      "action_history": [
+        "click(\"33\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"Submit\" (bid=27)",
+            "[LabelText] (bid=17)",
+            "[LabelText] (bid=20)",
+            "[LabelText] (bid=23)",
+            "[checkbox] \"4DVKz\" (bid=18)",
+            "[checkbox] \"gIn7y7F\" (bid=21)",
+            "[checkbox] \"kWZZn\" (bid=24)"
+          ],
+          "subgoal_text": "Select checkbox for 4DVKz and submit",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Select 4DVKz and click Submit.",
+      "action_history": [
+        "click(\"27\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"Submit\" (bid=33)",
+            "[LabelText] (bid=17)",
+            "[LabelText] (bid=20)",
+            "[LabelText] (bid=23)",
+            "[LabelText] (bid=26)",
+            "[LabelText] (bid=29)",
+            "[checkbox] \"XmpBN\" (bid=18)",
+            "[checkbox] \"l4\" (bid=21)",
+            "[checkbox] \"jEvw\" (bid=24)",
+            "[checkbox] \"w56n\" (bid=27)",
+            "[checkbox] \"agkXM\" (bid=30)"
+          ],
+          "subgoal_text": "Select checkboxes for l4 and w56n and submit",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Select l4, w56n and click Submit.",
+      "action_history": [
+        "click(\"33\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"Submit\" (bid=33)",
+            "[LabelText] (bid=17)",
+            "[LabelText] (bid=20)",
+            "[LabelText] (bid=23)",
+            "[LabelText] (bid=26)",
+            "[LabelText] (bid=29)",
+            "[checkbox] \"SQkB\" (bid=18)",
+            "[checkbox] \"LD9FLTd\" (bid=21)",
+            "[checkbox] \"VTC8gRp\" (bid=24)",
+            "[checkbox] \"tEUyRpB\" (bid=27)",
+            "[checkbox] \"ug\" (bid=30)"
+          ],
+          "subgoal_text": "Select SQkB, ug and click Submit",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Select SQkB, ug and click Submit.",
+      "action_history": [
+        "click(\"33\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"Submit\" (bid=33)",
+            "[LabelText] (bid=17)",
+            "[LabelText] (bid=20)",
+            "[LabelText] (bid=23)",
+            "[LabelText] (bid=26)",
+            "[LabelText] (bid=29)",
+            "[checkbox] \"0UMWM\" (bid=18)",
+            "[checkbox] \"TXv\" (bid=21)",
+            "[checkbox] \"OB7\" (bid=24)",
+            "[checkbox] \"et28kE\" (bid=27)",
+            "[checkbox] \"4X\" (bid=30)"
+          ],
+          "subgoal_text": "Select checkboxes for 0UMWM and 4X then submit",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Select 0UMWM, 4X and click Submit.",
+      "action_history": [
+        "click(\"33\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"Submit\" (bid=27)",
+            "[LabelText] (bid=17)",
+            "[LabelText] (bid=20)",
+            "[LabelText] (bid=23)",
+            "[checkbox] \"IcTe\" (bid=18)",
+            "[checkbox] \"hlBT\" (bid=21)",
+            "[checkbox] \"5R\" (bid=24)"
+          ],
+          "subgoal_text": "Select checkbox for hlBT and submit",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Select hlBT and click Submit.",
+      "action_history": [
+        "click(\"27\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[button] \"Submit\" (bid=27)",
+            "[LabelText] (bid=17)",
+            "[LabelText] (bid=20)",
+            "[LabelText] (bid=23)",
+            "[checkbox] \"AQCByBQ\" (bid=18)",
+            "[checkbox] \"ZkfNhty\" (bid=21)",
+            "[checkbox] \"J7\" (bid=24)"
+          ],
+          "subgoal_text": "Select checkbox for J7 and submit",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Select J7 and click Submit.",
+      "action_history": [
+        "click(\"27\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[dialog] \"\u00a0\" (bid=17)",
+            "[generic] (bid=18)",
+            "[button] \"Close\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'x' button to close the dialog",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Close the dialog box by clicking the \"x\".",
+      "action_history": [
+        "click(\"20\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)"
+          ],
+          "subgoal_text": "Click on the 'sed' link",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the link \"sed\".",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=14)",
+            "[generic] (bid=15)"
+          ],
+          "subgoal_text": "Click on the link 'lectus'",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the link \"lectus\".",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=14)",
+            "[generic] (bid=15)",
+            "[generic] (bid=16)",
+            "[generic] (bid=17)",
+            "[generic] (bid=18)",
+            "[generic] (bid=19)"
+          ],
+          "subgoal_text": "Click on the link 'adipiscing.'",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the link \"adipiscing.\".",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=14)",
+            "[generic] (bid=15)"
+          ],
+          "subgoal_text": "Click on the link 'lorem'",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the link \"lorem\".",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=14)"
+          ],
+          "subgoal_text": "Click on the link 'blandit'",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the link \"blandit\".",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)"
+          ],
+          "subgoal_text": "Click on the link 'ullamcorper'",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the link \"ullamcorper\".",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=14)"
+          ],
+          "subgoal_text": "Click on the link 'Ornare'",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the link \"Ornare\".",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=14)",
+            "[generic] (bid=15)",
+            "[generic] (bid=16)"
+          ],
+          "subgoal_text": "Click on the link 'tellus'",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the link \"tellus\".",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=14)",
+            "[generic] (bid=15)"
+          ],
+          "subgoal_text": "Click on the link 'hendrerit'",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the link \"hendrerit\".",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=14)"
+          ],
+          "subgoal_text": "Click on the link 'dis'",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the link \"dis\".",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=14)",
+            "[generic] (bid=15)",
+            "[generic] (bid=16)",
+            "[generic] (bid=17)"
+          ],
+          "subgoal_text": "Click on the link 'Est'",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the link \"Est\".",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[tablist] (bid=17)",
+            "[tab] \"Tab #1\" (bid=18)",
+            "[tab] \"Tab #2\" (bid=20)",
+            "[tab] \"Tab #3\" (bid=22)",
+            "[link] \"Tab #1\" (bid=19)",
+            "[link] \"Tab #2\" (bid=21)",
+            "[link] \"Tab #3\" (bid=23)"
+          ],
+          "subgoal_text": "Click on Tab #1.",
+          "action_type": 3,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on Tab #1.",
+      "action_history": [
+        "click(\"18\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[tablist] (bid=17)",
+            "[tab] \"Tab #1\" (bid=18)",
+            "[tab] \"Tab #2\" (bid=20)",
+            "[tab] \"Tab #3\" (bid=22)",
+            "[link] \"Tab #1\" (bid=19)",
+            "[link] \"Tab #2\" (bid=21)",
+            "[link] \"Tab #3\" (bid=23)"
+          ],
+          "subgoal_text": "Click on Tab #1.",
+          "action_type": 3,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on Tab #1.",
+      "action_history": [
+        "click(\"18\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[tablist] (bid=17)",
+            "[tab] \"Tab #1\" (bid=18)",
+            "[tab] \"Tab #2\" (bid=20)",
+            "[tab] \"Tab #3\" (bid=22)",
+            "[link] \"Tab #1\" (bid=19)",
+            "[link] \"Tab #2\" (bid=21)",
+            "[link] \"Tab #3\" (bid=23)"
+          ],
+          "subgoal_text": "Click on Tab #1.",
+          "action_type": 3,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on Tab #1.",
+      "action_history": [
+        "click(\"18\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[tablist] (bid=17)",
+            "[tab] \"Tab #1\" (bid=18)",
+            "[tab] \"Tab #2\" (bid=20)",
+            "[tab] \"Tab #3\" (bid=22)",
+            "[link] \"Tab #1\" (bid=19)",
+            "[link] \"Tab #2\" (bid=21)",
+            "[link] \"Tab #3\" (bid=23)"
+          ],
+          "subgoal_text": "Click on Tab #1.",
+          "action_type": 3,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on Tab #1.",
+      "action_history": [
+        "click(\"18\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[tablist] (bid=17)",
+            "[tab] \"Tab #1\" (bid=18)",
+            "[tab] \"Tab #2\" (bid=20)",
+            "[tab] \"Tab #3\" (bid=22)",
+            "[link] \"Tab #1\" (bid=19)",
+            "[link] \"Tab #2\" (bid=21)",
+            "[link] \"Tab #3\" (bid=23)"
+          ],
+          "subgoal_text": "Click on Tab #1.",
+          "action_type": 3,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on Tab #1.",
+      "action_history": [
+        "click(\"18\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[tablist] (bid=17)",
+            "[tab] \"Tab #1\" (bid=18)",
+            "[tab] \"Tab #2\" (bid=20)",
+            "[tab] \"Tab #3\" (bid=22)",
+            "[link] \"Tab #1\" (bid=19)",
+            "[link] \"Tab #2\" (bid=21)",
+            "[link] \"Tab #3\" (bid=23)"
+          ],
+          "subgoal_text": "Click on Tab #1.",
+          "action_type": 3,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on Tab #1.",
+      "action_history": [
+        "click(\"18\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[tablist] (bid=17)",
+            "[tab] \"Tab #1\" (bid=18)",
+            "[tab] \"Tab #2\" (bid=20)",
+            "[tab] \"Tab #3\" (bid=22)",
+            "[link] \"Tab #1\" (bid=19)",
+            "[link] \"Tab #2\" (bid=21)",
+            "[link] \"Tab #3\" (bid=23)"
+          ],
+          "subgoal_text": "Click on Tab #1.",
+          "action_type": 3,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on Tab #1.",
+      "action_history": [
+        "click(\"18\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[tablist] (bid=17)",
+            "[tab] \"Tab #1\" (bid=18)",
+            "[tab] \"Tab #2\" (bid=20)",
+            "[tab] \"Tab #3\" (bid=22)",
+            "[link] \"Tab #1\" (bid=19)",
+            "[link] \"Tab #2\" (bid=21)",
+            "[link] \"Tab #3\" (bid=23)"
+          ],
+          "subgoal_text": "Click on Tab #1.",
+          "action_type": 3,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on Tab #1.",
+      "action_history": [
+        "click(\"18\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[tablist] (bid=17)",
+            "[tab] \"Tab #1\" (bid=18)",
+            "[tab] \"Tab #2\" (bid=20)",
+            "[tab] \"Tab #3\" (bid=22)",
+            "[link] \"Tab #1\" (bid=19)",
+            "[link] \"Tab #2\" (bid=21)",
+            "[link] \"Tab #3\" (bid=23)"
+          ],
+          "subgoal_text": "Click on Tab #1.",
+          "action_type": 3,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on Tab #1.",
+      "action_history": [
+        "click(\"18\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=16)",
+            "[generic] (bid=18)",
+            "[generic] (bid=20)",
+            "[generic] (bid=22)",
+            "[LabelText] (bid=14)",
+            "[textbox] (bid=17) [editable]",
+            "[button] \"N\" (bid=19)",
+            "[textbox] (bid=21) [editable]",
+            "[textbox] (bid=23) [editable]",
+            "[checkbox] \"11L\" (bid=15)"
+          ],
+          "subgoal_text": "Click the 'N' button",
+          "action_type": 0,
+          "element_idx": 7
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on a \"button\" widget.",
+      "action_history": [
+        "click(\"19\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=16)",
+            "[generic] (bid=19)",
+            "[generic] (bid=21)",
+            "[generic] (bid=23)",
+            "[LabelText] (bid=14)",
+            "[LabelText] (bid=17)",
+            "[textbox] (bid=20) [editable]",
+            "[button] \"c\" (bid=22)",
+            "[textbox] (bid=24) [editable]",
+            "[checkbox] \"CA9\" (bid=15)",
+            "[checkbox] \"f\" (bid=18)"
+          ],
+          "subgoal_text": "Click the checkbox with bid=15",
+          "action_type": 3,
+          "element_idx": 10
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on a \"checkbox\" widget.",
+      "action_history": [
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=16)",
+            "[generic] (bid=18)",
+            "[generic] (bid=21)",
+            "[generic] (bid=23)",
+            "[LabelText] (bid=14)",
+            "[textbox] (bid=17) [editable]",
+            "[LabelText] (bid=19)",
+            "[textbox] (bid=22) [editable]",
+            "[textbox] (bid=24) [editable]",
+            "[radio] \"Ttlh\" (bid=15)",
+            "[checkbox] \"1p0\" (bid=20)"
+          ],
+          "subgoal_text": "Click the 'Ttlh' radio button",
+          "action_type": 3,
+          "element_idx": 10
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on a \"radio\" widget.",
+      "action_history": [
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=16)",
+            "[generic] (bid=18)",
+            "[generic] (bid=20)",
+            "[generic] (bid=23)",
+            "[LabelText] (bid=14)",
+            "[textbox] (bid=17) [editable]",
+            "[button] \"yzfh6\" (bid=19)",
+            "[LabelText] (bid=21)",
+            "[LabelText] (bid=24)",
+            "[checkbox] \"yobHF\" (bid=15)",
+            "[radio] \"FK\" (bid=22)",
+            "[checkbox] \"vRe\" (bid=25)"
+          ],
+          "subgoal_text": "Click the checkbox with bid=15",
+          "action_type": 3,
+          "element_idx": 10
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on a \"checkbox\" widget.",
+      "action_history": [
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=15)",
+            "[generic] (bid=17)",
+            "[generic] (bid=19)",
+            "[generic] (bid=21)",
+            "[textbox] (bid=14) [editable]",
+            "[textbox] (bid=16) [editable]",
+            "[textbox] (bid=18) [editable]",
+            "[textbox] (bid=20) [editable]",
+            "[textbox] (bid=22) [editable]"
+          ],
+          "subgoal_text": "Click on the text widget with bid=14",
+          "action_type": 0,
+          "element_idx": 5
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on a \"text\" widget.",
+      "action_history": [
+        "click(\"14\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=15)",
+            "[generic] (bid=17)",
+            "[generic] (bid=19)",
+            "[generic] (bid=21)",
+            "[textbox] (bid=14) [editable]",
+            "[textbox] (bid=16) [editable]",
+            "[textbox] (bid=18) [editable]",
+            "[textbox] (bid=20) [editable]",
+            "[textbox] (bid=22) [editable]"
+          ],
+          "subgoal_text": "Click on the textarea widget",
+          "action_type": 0,
+          "element_idx": 5
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on a \"textarea\" widget.",
+      "action_history": [
+        "click(\"14\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=15)",
+            "[generic] (bid=17)",
+            "[generic] (bid=20)",
+            "[generic] (bid=22)",
+            "[textbox] (bid=14) [editable]",
+            "[textbox] (bid=16) [editable]",
+            "[LabelText] (bid=18)",
+            "[button] \"b\" (bid=21)",
+            "[LabelText] (bid=23)",
+            "[checkbox] \"Yg\" (bid=19)",
+            "[checkbox] \"c\" (bid=24)"
+          ],
+          "subgoal_text": "Click on the textarea widget",
+          "action_type": 0,
+          "element_idx": 5
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on a \"textarea\" widget.",
+      "action_history": [
+        "click(\"14\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=15)",
+            "[generic] (bid=17)",
+            "[generic] (bid=19)",
+            "[generic] (bid=22)",
+            "[textbox] (bid=14) [editable]",
+            "[textbox] (bid=16) [editable]",
+            "[textbox] (bid=18) [editable]",
+            "[LabelText] (bid=20)",
+            "[textbox] (bid=23) [editable]",
+            "[checkbox] \"prlz\" (bid=21)"
+          ],
+          "subgoal_text": "Click on the textarea widget",
+          "action_type": 0,
+          "element_idx": 5
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on a \"textarea\" widget.",
+      "action_history": [
+        "click(\"14\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=16)",
+            "[generic] (bid=19)",
+            "[generic] (bid=21)",
+            "[generic] (bid=23)",
+            "[LabelText] (bid=14)",
+            "[LabelText] (bid=17)",
+            "[textbox] (bid=20) [editable]",
+            "[button] \"I\" (bid=22)",
+            "[LabelText] (bid=24)",
+            "[checkbox] \"cWY\" (bid=15)",
+            "[checkbox] \"iD\" (bid=18)",
+            "[radio] \"EjD\" (bid=25)"
+          ],
+          "subgoal_text": "Click the checkbox with bid=15",
+          "action_type": 3,
+          "element_idx": 10
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on a \"checkbox\" widget.",
+      "action_history": [
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=15)",
+            "[generic] (bid=17)",
+            "[generic] (bid=19)",
+            "[generic] (bid=21)",
+            "[textbox] (bid=14) [editable]",
+            "[textbox] (bid=16) [editable]",
+            "[textbox] (bid=18) [editable]",
+            "[textbox] (bid=20) [editable]",
+            "[textbox] (bid=22) [editable]"
+          ],
+          "subgoal_text": "Click on the text widget with bid=14",
+          "action_type": 0,
+          "element_idx": 5
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on a \"text\" widget.",
+      "action_history": [
+        "click(\"14\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=16)",
+            "[generic] (bid=18)",
+            "[generic] (bid=20)",
+            "[generic] (bid=23)",
+            "[LabelText] (bid=14)",
+            "[button] \"Bx\" (bid=17)",
+            "[textbox] (bid=19) [editable]",
+            "[LabelText] (bid=21)",
+            "[LabelText] (bid=24)",
+            "[checkbox] \"GJ5\" (bid=15)",
+            "[radio] \"Shmrm\" (bid=22)",
+            "[radio] \"i\" (bid=25)"
+          ],
+          "subgoal_text": "Click the 'N' button",
+          "action_type": 0,
+          "element_idx": 6
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on a \"button\" widget.",
+      "action_history": [
+        "click(\"17\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=16)",
+            "[generic] (bid=18)",
+            "[generic] (bid=21)",
+            "[generic] (bid=23)",
+            "[LabelText] (bid=14)",
+            "[textbox] (bid=17) [editable]",
+            "[LabelText] (bid=19)",
+            "[button] \"0IkW\" (bid=22)",
+            "[textbox] (bid=24) [editable]",
+            "[checkbox] \"4DV\" (bid=15)",
+            "[checkbox] \"n7y\" (bid=20)"
+          ],
+          "subgoal_text": "Click on the textarea widget",
+          "action_type": 0,
+          "element_idx": 6
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on a \"textarea\" widget.",
+      "action_history": [
+        "click(\"17\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=15)",
+            "[generic] (bid=17)",
+            "[generic] (bid=20)",
+            "[generic] (bid=23)",
+            "[textbox] (bid=14) [editable]",
+            "[textbox] (bid=16) [editable]",
+            "[LabelText] (bid=18)",
+            "[LabelText] (bid=21)",
+            "[button] \"DI3ck\" (bid=24)",
+            "[radio] \"pG\" (bid=19)",
+            "[radio] \"ky\" (bid=22)"
+          ],
+          "subgoal_text": "Click on the textarea widget",
+          "action_type": 0,
+          "element_idx": 5
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on a \"textarea\" widget.",
+      "action_history": [
+        "click(\"14\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=15)",
+            "[generic] (bid=17)",
+            "[generic] (bid=19)",
+            "[generic] (bid=22)",
+            "[textbox] (bid=14) [editable]",
+            "[textbox] (bid=16) [editable]",
+            "[textbox] (bid=18) [editable]",
+            "[LabelText] (bid=20)",
+            "[button] \"hF\" (bid=23)",
+            "[radio] \"cw5\" (bid=21)"
+          ],
+          "subgoal_text": "Click on the textarea widget",
+          "action_type": 0,
+          "element_idx": 5
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on a \"textarea\" widget.",
+      "action_history": [
+        "click(\"14\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=15)",
+            "[generic] (bid=17)",
+            "[generic] (bid=20)",
+            "[generic] (bid=23)",
+            "[textbox] (bid=14) [editable]",
+            "[button] \"E7A1O\" (bid=16)",
+            "[LabelText] (bid=18)",
+            "[LabelText] (bid=21)",
+            "[LabelText] (bid=24)",
+            "[checkbox] \"FVran\" (bid=19)",
+            "[checkbox] \"BgGG\" (bid=22)",
+            "[checkbox] \"Kz0\" (bid=25)"
+          ],
+          "subgoal_text": "Click on the text widget with bid=14",
+          "action_type": 0,
+          "element_idx": 5
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on a \"text\" widget.",
+      "action_history": [
+        "click(\"14\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=16)",
+            "[generic] (bid=19)",
+            "[generic] (bid=22)",
+            "[generic] (bid=24)",
+            "[LabelText] (bid=14)",
+            "[LabelText] (bid=17)",
+            "[LabelText] (bid=20)",
+            "[textbox] (bid=23) [editable]",
+            "[button] \"oTWk\" (bid=25)",
+            "[checkbox] \"IcT\" (bid=15)",
+            "[radio] \"QhlBT\" (bid=18)",
+            "[radio] \"5\" (bid=21)"
+          ],
+          "subgoal_text": "Click the checkbox with bid=15",
+          "action_type": 3,
+          "element_idx": 10
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on a \"checkbox\" widget.",
+      "action_history": [
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=12) [editable]"
+          ],
+          "subgoal_text": "Focus on the text box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Focus into the textbox.",
+      "action_history": [
+        "click(\"12\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=14)",
+            "[generic] (bid=15)",
+            "[generic] (bid=16)"
+          ],
+          "subgoal_text": "Click on the\u6a44\u6984colored box.",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the olive colored box.",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=14)",
+            "[generic] (bid=15)",
+            "[generic] (bid=16)"
+          ],
+          "subgoal_text": "Click the yellow box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the yellow colored box.",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=14)",
+            "[generic] (bid=15)",
+            "[generic] (bid=16)"
+          ],
+          "subgoal_text": "Click the grey box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the grey colored box.",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=14)",
+            "[generic] (bid=15)",
+            "[generic] (bid=16)"
+          ],
+          "subgoal_text": "Click the white box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the white colored box.",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=14)",
+            "[generic] (bid=15)",
+            "[generic] (bid=16)"
+          ],
+          "subgoal_text": "Click on the\u6a44\u6984colored box.",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the olive colored box.",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=14)",
+            "[generic] (bid=15)",
+            "[generic] (bid=16)"
+          ],
+          "subgoal_text": "Click the orange box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the orange colored box.",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=14)",
+            "[generic] (bid=15)",
+            "[generic] (bid=16)"
+          ],
+          "subgoal_text": "Click on the lime colored box.",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the lime colored box.",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[generic] (bid=13)",
+            "[generic] (bid=14)",
+            "[generic] (bid=15)",
+            "[generic] (bid=16)"
+          ],
+          "subgoal_text": "Click the white box",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Click on the white colored box.",
+      "action_history": [
+        "click(\"13\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Myron' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Myron' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Myron\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Myron\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Kanesha' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Kanesha' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Kanesha\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Kanesha\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Cristin' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Cristin' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Cristin\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Cristin\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Cheree' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Cheree' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Cheree\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Cheree\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Briana' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Briana' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Briana\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Briana\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Ashlea' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Ashlea' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Ashlea\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Ashlea\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Jess' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Jess' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Jess\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Jess\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Chas' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Chas' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Chas\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Chas\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Macie' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Macie' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Macie\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Macie\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Renda' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Renda' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Renda\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Renda\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Livia' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Livia' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Livia\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Livia\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Nieves' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Nieves' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Nieves\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Nieves\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Livia' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Livia' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Livia\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Livia\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Tula' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Tula' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Tula\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Tula\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Rex' into the textbox and click submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Rex' into the textbox and click submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Rex\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Rex\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Karrie' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Karrie' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Karrie\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Karrie\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Jess' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Jess' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Jess\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Jess\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Olin' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Olin' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Olin\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Olin\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Nieves' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Nieves' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Nieves\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Nieves\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Lyda' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Lyda' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Lyda\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Lyda\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Donovan' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Donovan' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Donovan\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Donovan\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Macie' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Macie' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Macie\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Macie\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Cristin' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Cristin' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Cristin\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Cristin\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Beaulah' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Beaulah' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Beaulah\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Beaulah\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Truman' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Truman' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Truman\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Truman\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Livia' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Livia' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Livia\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Livia\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Marcella' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Marcella' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Marcella\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Marcella\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Enola' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Enola' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Enola\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Enola\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Lyda' into the textbox and submit",
+          "action_type": 1,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[textbox] (bid=14) [editable]",
+            "[button] \"Submit\" (bid=15)"
+          ],
+          "subgoal_text": "Enter 'Lyda' into the textbox and submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter \"Lyda\" into the text field and press Submit.",
+      "action_history": [
+        "fill(\"14\", \"Lyda\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[InputTime] (bid=14)",
+            "[button] \"Submit\" (bid=15)",
+            "[spinbutton] \"Hours\" (bid=14)",
+            "[spinbutton] \"Minutes\" (bid=14)",
+            "[spinbutton] \"AM/PM\" (bid=14)"
+          ],
+          "subgoal_text": "Enter 12:43 PM and click submit",
+          "action_type": 1,
+          "element_idx": 2
+        },
+        {
+          "dom_texts": [
+            "[InputTime] (bid=14)",
+            "[button] \"Submit\" (bid=15)",
+            "[spinbutton] \"Hours\" (bid=14)",
+            "[spinbutton] \"Minutes\" (bid=14)",
+            "[spinbutton] \"AM/PM\" (bid=14)"
+          ],
+          "subgoal_text": "Enter 12:43 PM and click submit",
+          "action_type": 0,
+          "element_idx": 1
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Enter 12:43 PM as the time and press submit.",
+      "action_history": [
+        "fill(\"14\", \"12:43\")",
+        "click(\"15\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[listitem] (bid=17)",
+            "[listitem] (bid=19)",
+            "[listitem] (bid=21)",
+            "[listitem] (bid=33)",
+            "[generic] (bid=22)",
+            "[generic] (bid=23)",
+            "[generic] (bid=34)",
+            "[generic] (bid=35)"
+          ],
+          "subgoal_text": "Click on the item named 'Cheree' in the list.",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Navigate through the file tree. Find and click on the folder or file named \"Cheree\".",
+      "action_history": [
+        "click(\"17\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[listitem] (bid=17)",
+            "[listitem] (bid=19)",
+            "[listitem] (bid=23)",
+            "[listitem] (bid=25)",
+            "[listitem] (bid=27)",
+            "[listitem] (bid=35)",
+            "[listitem] (bid=37)",
+            "[generic] (bid=20)",
+            "[generic] (bid=21)",
+            "[generic] (bid=28)",
+            "[generic] (bid=29)",
+            "[generic] (bid=38)",
+            "[generic] (bid=39)"
+          ],
+          "subgoal_text": "Click on the folder or file named 'Marcella'",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Navigate through the file tree. Find and click on the folder or file named \"Marcella\".",
+      "action_history": [
+        "click(\"17\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[listitem] (bid=17)",
+            "[listitem] (bid=29)",
+            "[generic] (bid=18)",
+            "[generic] (bid=19)",
+            "[generic] (bid=30)",
+            "[generic] (bid=31)"
+          ],
+          "subgoal_text": "Click on the folder or file named 'Truman'",
+          "action_type": 0,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[listitem] (bid=17)",
+            "[listitem] (bid=29)",
+            "[generic] (bid=18)",
+            "[generic] (bid=19)",
+            "[generic] (bid=30)",
+            "[generic] (bid=31)",
+            "[listitem] (bid=21)",
+            "[listitem] (bid=25)",
+            "[listitem] (bid=27)",
+            "[generic] (bid=22)",
+            "[generic] (bid=23)"
+          ],
+          "subgoal_text": "Click on the folder or file named 'Truman'",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Navigate through the file tree. Find and click on the folder or file named \"Truman\".",
+      "action_history": [
+        "click(\"17\")",
+        "click(\"17\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[listitem] (bid=17)",
+            "[listitem] (bid=29)",
+            "[generic] (bid=18)",
+            "[generic] (bid=19)",
+            "[generic] (bid=30)",
+            "[generic] (bid=31)"
+          ],
+          "subgoal_text": "Click on the folder or file named 'Karrie'",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Navigate through the file tree. Find and click on the folder or file named \"Karrie\".",
+      "action_history": [
+        "click(\"17\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[listitem] (bid=17)",
+            "[listitem] (bid=19)",
+            "[listitem] (bid=29)",
+            "[listitem] (bid=37)",
+            "[listitem] (bid=41)",
+            "[generic] (bid=20)",
+            "[generic] (bid=21)",
+            "[generic] (bid=30)",
+            "[generic] (bid=31)",
+            "[generic] (bid=38)",
+            "[generic] (bid=39)",
+            "[generic] (bid=42)",
+            "[generic] (bid=43)"
+          ],
+          "subgoal_text": "Click on the folder or file named 'Myron'",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Navigate through the file tree. Find and click on the folder or file named \"Myron\".",
+      "action_history": [
+        "click(\"17\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[listitem] (bid=17)",
+            "[listitem] (bid=25)",
+            "[generic] (bid=18)",
+            "[generic] (bid=19)",
+            "[generic] (bid=26)",
+            "[generic] (bid=27)"
+          ],
+          "subgoal_text": "Click on the folder or file named 'Dolores'",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Navigate through the file tree. Find and click on the folder or file named \"Dolores\".",
+      "action_history": [
+        "click(\"17\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[listitem] (bid=17)",
+            "[listitem] (bid=25)",
+            "[generic] (bid=18)",
+            "[generic] (bid=19)"
+          ],
+          "subgoal_text": "Navigate to the folder or file named 'Kanesha' in the file tree.",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 1,
+      "task_desc": "Navigate through the file tree. Find and click on the folder or file named \"Kanesha\".",
+      "action_history": [
+        "click(\"17\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[image] (bid=21)",
+            "[image] (bid=22)",
+            "[image] (bid=23)",
+            "[image] (bid=41)",
+            "[image] (bid=42)",
+            "[image] (bid=43)",
+            "[image] (bid=25)",
+            "[image] (bid=45)"
+          ],
+          "subgoal_text": "Click Reply Button for User Bernardine",
+          "action_type": 0,
+          "element_idx": 0
+        },
+        {
+          "dom_texts": [
+            "[image] (bid=21)",
+            "[image] (bid=22)",
+            "[image] (bid=23)",
+            "[image] (bid=41)",
+            "[image] (bid=42)",
+            "[image] (bid=43)",
+            "[image] (bid=25)",
+            "[image] (bid=45)"
+          ],
+          "subgoal_text": "Click Reply Button for User Bernardine",
+          "action_type": 0,
+          "element_idx": 0
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "For the user @bernardine, click on the \"Reply\" button.",
+      "action_history": [
+        "click(\"21\")",
+        "click(\"21\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -6",
+          "action_type": 1,
+          "element_idx": 3
+        },
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -6",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Select -6 with the spinner and hit Submit.",
+      "action_history": [
+        "fill(\"18\", \"-6\")",
+        "click(\"25\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -6",
+          "action_type": 1,
+          "element_idx": 3
+        },
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -6",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Select -6 with the spinner and hit Submit.",
+      "action_history": [
+        "fill(\"18\", \"-6\")",
+        "click(\"25\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -10",
+          "action_type": 1,
+          "element_idx": 3
+        },
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -10",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Select -10 with the spinner and hit Submit.",
+      "action_history": [
+        "fill(\"18\", \"-10\")",
+        "click(\"25\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -5",
+          "action_type": 1,
+          "element_idx": 3
+        },
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -5",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Select -5 with the spinner and hit Submit.",
+      "action_history": [
+        "fill(\"18\", \"-5\")",
+        "click(\"25\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in spin button",
+          "action_type": 1,
+          "element_idx": 3
+        },
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in spin button",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Select 3 with the spinner and hit Submit.",
+      "action_history": [
+        "fill(\"18\", \"3\")",
+        "click(\"25\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button",
+          "action_type": 1,
+          "element_idx": 3
+        },
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Select 5 with the spinner and hit Submit.",
+      "action_history": [
+        "fill(\"18\", \"5\")",
+        "click(\"25\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in spin button",
+          "action_type": 1,
+          "element_idx": 3
+        },
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in spin button",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Select 3 with the spinner and hit Submit.",
+      "action_history": [
+        "fill(\"18\", \"3\")",
+        "click(\"25\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -6",
+          "action_type": 1,
+          "element_idx": 3
+        },
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -6",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Select -6 with the spinner and hit Submit.",
+      "action_history": [
+        "fill(\"18\", \"-6\")",
+        "click(\"25\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -2.",
+          "action_type": 1,
+          "element_idx": 3
+        },
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -2.",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Select -2 with the spinner and hit Submit.",
+      "action_history": [
+        "fill(\"18\", \"-2\")",
+        "click(\"25\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -9",
+          "action_type": 1,
+          "element_idx": 3
+        },
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -9",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Select -9 with the spinner and hit Submit.",
+      "action_history": [
+        "fill(\"18\", \"-9\")",
+        "click(\"25\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button",
+          "action_type": 1,
+          "element_idx": 3
+        },
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Select 5 with the spinner and hit Submit.",
+      "action_history": [
+        "fill(\"18\", \"5\")",
+        "click(\"25\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in spin button",
+          "action_type": 1,
+          "element_idx": 3
+        },
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in spin button",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Select 3 with the spinner and hit Submit.",
+      "action_history": [
+        "fill(\"18\", \"3\")",
+        "click(\"25\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -6",
+          "action_type": 1,
+          "element_idx": 3
+        },
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -6",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Select -6 with the spinner and hit Submit.",
+      "action_history": [
+        "fill(\"18\", \"-6\")",
+        "click(\"25\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -10",
+          "action_type": 1,
+          "element_idx": 3
+        },
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -10",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Select -10 with the spinner and hit Submit.",
+      "action_history": [
+        "fill(\"18\", \"-10\")",
+        "click(\"25\")"
+      ]
+    },
+    {
+      "transitions": [
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -6",
+          "action_type": 1,
+          "element_idx": 3
+        },
+        {
+          "dom_texts": [
+            "[LabelText] (bid=16)",
+            "[generic] (bid=17)",
+            "[button] \"Submit\" (bid=25)",
+            "[spinbutton] \"Select a value:\" (bid=18) [editable]"
+          ],
+          "subgoal_text": "Fill in the spin button with -6",
+          "action_type": 0,
+          "element_idx": 2
+        }
+      ],
+      "success": true,
+      "n_steps": 2,
+      "task_desc": "Select -6 with the spinner and hit Submit.",
+      "action_history": [
+        "fill(\"18\", \"-6\")",
+        "click(\"25\")"
+      ]
+    }
+  ],
+  "stats": {
+    "total": 836,
+    "success": 192,
+    "by_task": {
+      "click-button": {
+        "total": 30,
+        "success": 28,
+        "sr": 93.33333333333333
+      },
+      "click-checkboxes": {
+        "total": 30,
+        "success": 9,
+        "sr": 30.0
+      },
+      "click-dialog": {
+        "total": 30,
+        "success": 28,
+        "sr": 93.33333333333333
+      },
+      "click-link": {
+        "total": 30,
+        "success": 11,
+        "sr": 36.666666666666664
+      },
+      "click-option": {
+        "total": 30,
+        "success": 0,
+        "sr": 0.0
+      },
+      "click-tab": {
+        "total": 30,
+        "success": 9,
+        "sr": 30.0
+      },
+      "click-widget": {
+        "total": 30,
+        "success": 16,
+        "sr": 53.333333333333336
+      },
+      "focus-text": {
+        "total": 30,
+        "success": 30,
+        "sr": 100.0
+      },
+      "use-autocomplete": {
+        "total": 30,
+        "success": 0,
+        "sr": 0.0
+      },
+      "click-color": {
+        "total": 30,
+        "success": 8,
+        "sr": 26.666666666666668
+      },
+      "click-button-sequence": {
+        "total": 30,
+        "success": 0,
+        "sr": 0.0
+      },
+      "email-inbox": {
+        "total": 30,
+        "success": 0,
+        "sr": 0.0
+      },
+      "enter-date": {
+        "total": 30,
+        "success": 0,
+        "sr": 0.0
+      },
+      "enter-text": {
+        "total": 30,
+        "success": 29,
+        "sr": 96.66666666666667
+      },
+      "enter-time": {
+        "total": 30,
+        "success": 1,
+        "sr": 3.3333333333333335
+      },
+      "login-user": {
+        "total": 30,
+        "success": 0,
+        "sr": 0.0
+      },
+      "navigate-tree": {
+        "total": 30,
+        "success": 7,
+        "sr": 23.333333333333332
+      },
+      "search-engine": {
+        "total": 30,
+        "success": 0,
+        "sr": 0.0
+      },
+      "social-media": {
+        "total": 30,
+        "success": 1,
+        "sr": 3.3333333333333335
+      },
+      "use-spinner": {
+        "total": 30,
+        "success": 15,
+        "sr": 50.0
+      },
+      "book-flight": {
+        "total": 30,
+        "success": 0,
+        "sr": 0.0
+      },
+      "choose-date": {
+        "total": 30,
+        "success": 0,
+        "sr": 0.0
+      },
+      "click-pie": {
+        "total": 30,
+        "success": 0,
+        "sr": 0.0
+      },
+      "copy-paste": {
+        "total": 30,
+        "success": 0,
+        "sr": 0.0
+      },
+      "grid-coordinate": {
+        "total": 30,
+        "success": 0,
+        "sr": 0.0
+      },
+      "multi-orderings": {
+        "total": 30,
+        "success": 0,
+        "sr": 0.0
+      },
+      "resize-textarea": {
+        "total": 30,
+        "success": 0,
+        "sr": 0.0
+      },
+      "terminal": {
+        "total": 30,
+        "success": 0,
+        "sr": 0.0
+      }
+    }
+  }
+}

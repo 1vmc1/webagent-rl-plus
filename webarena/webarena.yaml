@@ -1,0 +1,110 @@
+# config/webarena.yaml
+# WebAgent-RL+ — конфигурация для обучения на WebArena (DGX01, V100 x8)
+#
+# Отличия от default.yaml (MiniWob++):
+#   - max_steps_per_episode: 30 (реальные сайты требуют больше шагов)
+#   - step_timeout_s: 30 (реальные сайты грузятся дольше)
+#   - dom_max_tokens: 1024 (реальные DOM сложнее)
+#   - total_env_steps: 100000 (дольше обучение)
+#   - rollout_size: 16 (каждый шаг дольше → меньше буфер)
+#   - benchmark: webarena_lite
+
+# ─── Воспроизводимость ────────────────────────────────────────────────────────
+seed: 42
+use_curriculum: true
+use_reward_fusion: true
+use_hierarchy: true
+
+# ─── LLM-планер ───────────────────────────────────────────────────────────────
+use_llm: false
+llm:
+  model_name: "/models/Qwen3-8B"           # Qwen 3, путь внутри контейнера
+  dtype: "bfloat16"
+  device_map: "cuda:0"
+  attn_implementation: "eager"                  # eager для совместимости
+  max_new_tokens: 256
+  temperature: 0.2
+  planner_call_freq: 5
+  kl_penalty_coeff: 0.05
+  prompt_cache_size: 64
+
+# ─── Браузерная среда ─────────────────────────────────────────────────────────
+env:
+  browser: "chromium"
+  headless: true
+  viewport_width: 1280
+  viewport_height: 720
+  max_steps_per_episode: 30         # MiniWob: 10, WebArena: 30
+  dom_max_tokens: 1024              # MiniWob: 512, WebArena: 1024
+  dom_candidates_k: 64
+  screenshot_on_step: false
+  n_parallel_envs: 4                # WebArena: 4 (persistent WorkerPool)
+  step_timeout_s: 30                # MiniWob: 10, WebArena: 30
+  benchmark: "webarena_lite"
+  # WebArena-специфичные параметры
+  webarena:
+    shopping_url: "http://webarena-shopping"
+    cms_url: "http://webarena-cms"
+    gitlab_url: "http://webarena-gitlab"
+    reddit_url: "http://webarena-reddit"
+    map_url: "http://webarena-map:3000"
+    homepage_url: "http://homepage:4399"
+    reset_between_episodes: true     # сбрасывать состояние сайтов
+    train_task_ids_end: 647          # первые 647 задач — train split
+    eval_task_ids_start: 647         # с 647 — eval split (165 задач)
+
+# ─── Вознаграждение ───────────────────────────────────────────────────────────
+reward:
+  w_orm: 0.5
+  w_dom: 0.3
+  w_waypoint: 0.2
+  penalty_repeat: -0.05
+  penalty_timeout: -0.2
+  waypoint_bonus: 0.1
+  orm_threshold_partial: 0.4
+  orm_threshold_full: 0.8
+
+# ─── Куррикулум ───────────────────────────────────────────────────────────────
+curriculum:
+  alpha: 0.4
+  beta: 0.4
+  gamma: 0.2
+  task_pool_size: 700                # 647 задач WebArena train
+  min_psucc_threshold: 0.05
+  max_psucc_threshold: 0.95
+  update_freq: 10
+  uncertainty_window: 20
+  db_path: "curriculum_webarena.db"
+
+# ─── PPO / обучение политики ──────────────────────────────────────────────────
+ppo:
+  learning_rate: 1.0e-4              # чуть ниже чем MiniWob (сложнее задачи)
+  clip_epsilon: 0.2
+  gamma: 0.99
+  gae_lambda: 0.95
+  ppo_epochs: 4
+  rollout_size: 64                   # v2: increased for parallel (4 workers × ~15 trans/ep)
+  mini_batch_size: 16
+  entropy_coeff: 0.01
+  value_loss_coeff: 0.5
+  max_grad_norm: 0.5
+  total_env_steps: 100000            # MiniWob: 500000, WebArena: 100000
+  checkpoint_every_n_iters: 25
+  checkpoint_dir: "checkpoints"
+
+# ─── Политика исполнителя ─────────────────────────────────────────────────────
+executor:
+  dom_embed_dim: 768
+  hidden_dim: 512
+  n_action_types: 4
+  dom_encoder_model: "microsoft/deberta-v3-small"
+  dom_encoder_device: "cuda:0"
+
+# ─── Логирование ─────────────────────────────────────────────────────────────
+logging:
+  use_wandb: false
+  wandb_project: "webagent_rl_plus_webarena"
+  wandb_entity: null
+  log_every_n_iters: 1               # логировать каждую итерацию (эпизоды дольше)
+  eval_every_n_iters: 50
+  eval_n_tasks: 30                   # меньше eval-задач за раз (дольше)

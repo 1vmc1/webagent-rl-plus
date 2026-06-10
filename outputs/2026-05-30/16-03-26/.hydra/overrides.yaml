@@ -1,0 +1,4 @@
+- run_name=v22p_kl
+- sft_checkpoint=/workspace/webagent_rl_plus/outputs/sft_v5.pt
+- n_parallel_envs=4
+- env.headless=true

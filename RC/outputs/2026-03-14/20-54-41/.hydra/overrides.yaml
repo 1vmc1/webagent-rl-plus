@@ -1,0 +1,3 @@
+- seed=1
+- +run_name=llm_test
+- ppo.total_env_steps=300

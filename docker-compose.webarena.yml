@@ -1,0 +1,75 @@
+services:
+  webarena-cms:
+    image: shopping_admin_final_0719
+    container_name: webarena-cms
+    ports:
+      - "7780:80"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:80/"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 60s
+    restart: unless-stopped
+    networks:
+      - webagent_net
+
+  agent:
+    build:
+      context: .
+      dockerfile: Dockerfile.webarena
+    container_name: webagent_webarena
+    depends_on:
+      webarena-cms:
+        condition: service_healthy
+    environment:
+      - PYTHONPATH=/workspace:/workspace/webagent_rl_plus
+      - PYTHONUNBUFFERED=1
+      - CUDA_VISIBLE_DEVICES=0
+      - SHOPPING=http://webarena-cms:80
+      - CMS=http://webarena-cms:80
+      - WA_SHOPPING=http://webarena-cms:80/
+      - WA_SHOPPING_ADMIN=http://webarena-cms:80/admin
+      - WA_REDDIT=http://webarena-cms:80
+      - WA_GITLAB=http://webarena-cms:80
+      - WA_MAP=http://webarena-cms:80
+      - WA_WIKIPEDIA=http://webarena-cms:80
+      - WA_HOMEPAGE=http://webarena-cms:80
+      - GITLAB=http://webarena-cms:80
+      - REDDIT=http://webarena-cms:80
+      - MAP=http://webarena-cms:80
+    volumes:
+      - .:/workspace/webagent_rl_plus
+      - ./checkpoints:/workspace/webagent_rl_plus/checkpoints
+      - ./outputs:/workspace/webagent_rl_plus/outputs
+      - C:\DIPLOM\models:/models
+    ports:
+      - "5901:5900"
+      - "6081:6080"
+    command: >
+      bash -c "python train_webarena.py
+      --config-path /workspace/webagent_rl_plus/config
+      --config-name webarena
+      seed=1
+      +run_name=webarena_shopping_10k
+      use_llm=true
+      llm.model_name=/models/Qwen2.5-7B-Instruct
+      llm.attn_implementation=eager
+      ppo.total_env_steps=10000
+      ppo.rollout_size=16
+      ppo.checkpoint_every_n_iters=50
+      logging.log_every_n_iters=5"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    networks:
+      - webagent_net
+    restart: on-failure
+
+networks:
+  webagent_net:
+    driver: bridge

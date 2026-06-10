@@ -1,0 +1,288 @@
+
+============================================================
+DIAGNOSING: click-tab-2
+============================================================
+
+  --- seed=0 ---
+  GOAL: Switch between the tabs to find and click on the link "vel".
+  QUOTED TARGETS: ['vel']
+  COMMA TARGETS: ['on the link "vel']
+  ELEMENTS (12):
+    [0] role=tablist              name='' bid=17 [clickable]
+    [1] role=tab                  name='Tab #1' bid=18 [selected=True, expanded=True]
+    [2] role=tab                  name='Tab #2' bid=20 [selected=False, expanded=False]
+    [3] role=tab                  name='Tab #3' bid=22 [selected=False, expanded=False]
+    [4] role=link                 name='Tab #1' bid=19 [clickable]
+    [5] role=link                 name='Tab #2' bid=21 [clickable]
+    [6] role=link                 name='Tab #3' bid=23 [clickable]
+    [7] role=generic              name='' bid=26 [clickable]
+    [8] role=generic              name='' bid=27 [clickable]
+    [9] role=generic              name='' bid=28 [clickable]
+    [10] role=generic              name='' bid=29 [clickable]
+    [11] role=generic              name='' bid=30 [clickable]
+
+  AFTER CLICKING: role=generic name='' bid=26
+  done=True, success=False
+
+  --- seed=1 ---
+  GOAL: Switch between the tabs to find and click on the link "faucibus".
+  QUOTED TARGETS: ['faucibus']
+  COMMA TARGETS: ['on the link "faucibus']
+  ELEMENTS (8):
+    [0] role=tablist              name='' bid=17 [clickable]
+    [1] role=tab                  name='Tab #1' bid=18 [selected=True, expanded=True]
+    [2] role=tab                  name='Tab #2' bid=20 [selected=False, expanded=False]
+    [3] role=tab                  name='Tab #3' bid=22 [selected=False, expanded=False]
+    [4] role=link                 name='Tab #1' bid=19 [clickable]
+    [5] role=link                 name='Tab #2' bid=21 [clickable]
+    [6] role=link                 name='Tab #3' bid=23 [clickable]
+    [7] role=generic              name='' bid=26 [clickable]
+
+  AFTER CLICKING: role=generic name='' bid=26
+  done=True, success=False
+
+  --- seed=2 ---
+  GOAL: Switch between the tabs to find and click on the link "rhoncus".
+  QUOTED TARGETS: ['rhoncus']
+  COMMA TARGETS: ['on the link "rhoncus']
+  ELEMENTS (12):
+    [0] role=tablist              name='' bid=17 [clickable]
+    [1] role=tab                  name='Tab #1' bid=18 [selected=True, expanded=True]
+    [2] role=tab                  name='Tab #2' bid=20 [selected=False, expanded=False]
+    [3] role=tab                  name='Tab #3' bid=22 [selected=False, expanded=False]
+    [4] role=link                 name='Tab #1' bid=19 [clickable]
+    [5] role=link                 name='Tab #2' bid=21 [clickable]
+    [6] role=link                 name='Tab #3' bid=23 [clickable]
+    [7] role=generic              name='' bid=26 [clickable]
+    [8] role=generic              name='' bid=27 [clickable]
+    [9] role=generic              name='' bid=28 [clickable]
+    [10] role=generic              name='' bid=29 [clickable]
+    [11] role=generic              name='' bid=30 [clickable]
+
+  AFTER CLICKING: role=generic name='' bid=26
+  done=True, success=False
+
+
+============================================================
+DIAGNOSING: click-checkboxes
+============================================================
+
+  --- seed=0 ---
+  GOAL: Select Nb and click Submit.
+  QUOTED TARGETS: []
+  COMMA TARGETS: ['Nb and click Submit']
+  ELEMENTS (7):
+    [0] role=button               name='Submit' bid=27 [clickable]
+    [1] role=LabelText            name='' bid=17 [clickable]
+    [2] role=LabelText            name='' bid=20 [clickable]
+    [3] role=LabelText            name='' bid=23 [clickable]
+    [4] role=checkbox             name='11LO' bid=18 [clickable, checked=false]
+    [5] role=checkbox             name='Nb' bid=21 [clickable, checked=false]
+    [6] role=checkbox             name='Ne' bid=24 [clickable, checked=false]
+
+  AFTER CLICKING: role=checkbox name='11LO' bid=18
+  done=False, success=False
+  No new elements appeared (total=7)
+
+  --- seed=1 ---
+  GOAL: Select Jc, s6WcI, XMHY, HJ6c and click Submit.
+  QUOTED TARGETS: []
+  COMMA TARGETS: ['Jc', 's6WcI', 'XMHY', 'HJ6c and click Submit']
+  ELEMENTS (13):
+    [0] role=button               name='Submit' bid=36 [clickable]
+    [1] role=LabelText            name='' bid=17 [clickable]
+    [2] role=LabelText            name='' bid=20 [clickable]
+    [3] role=LabelText            name='' bid=23 [clickable]
+    [4] role=LabelText            name='' bid=26 [clickable]
+    [5] role=LabelText            name='' bid=29 [clickable]
+    [6] role=LabelText            name='' bid=32 [clickable]
+    [7] role=checkbox             name='Jc' bid=18 [clickable, checked=false]
+    [8] role=checkbox             name='s6WcI' bid=21 [clickable, checked=false]
+    [9] role=checkbox             name='XMHY' bid=24 [clickable, checked=false]
+    [10] role=checkbox             name='0QW' bid=27 [clickable, checked=false]
+    [11] role=checkbox             name='Mtb' bid=30 [clickable, checked=false]
+    [12] role=checkbox             name='HJ6c' bid=33 [clickable, checked=false]
+
+  AFTER CLICKING: role=checkbox name='Jc' bid=18
+  done=False, success=False
+  No new elements appeared (total=13)
+
+  --- seed=2 ---
+  GOAL: Select CA9b and click Submit.
+  QUOTED TARGETS: []
+  COMMA TARGETS: ['CA9b and click Submit']
+  ELEMENTS (7):
+    [0] role=button               name='Submit' bid=27 [clickable]
+    [1] role=LabelText            name='' bid=17 [clickable]
+    [2] role=LabelText            name='' bid=20 [clickable]
+    [3] role=LabelText            name='' bid=23 [clickable]
+    [4] role=checkbox             name='CA9b' bid=18 [clickable, checked=false]
+    [5] role=checkbox             name='UR0' bid=21 [clickable, checked=false]
+    [6] role=checkbox             name='1uc' bid=24 [clickable, checked=false]
+
+  AFTER CLICKING: role=checkbox name='CA9b' bid=18
+  done=False, success=False
+  No new elements appeared (total=7)
+
+
+============================================================
+DIAGNOSING: click-option
+============================================================
+
+  --- seed=0 ---
+  GOAL: Select QWS1FL and click Submit.
+  QUOTED TARGETS: []
+  COMMA TARGETS: ['QWS1FL and click Submit']
+  ELEMENTS (7):
+    [0] role=button               name='Submit' bid=27 [clickable]
+    [1] role=LabelText            name='' bid=17 [clickable]
+    [2] role=LabelText            name='' bid=20 [clickable]
+    [3] role=LabelText            name='' bid=23 [clickable]
+    [4] role=radio                name='11LO' bid=18 [clickable, checked=false]
+    [5] role=radio                name='eNbwtNe' bid=21 [clickable, checked=false]
+    [6] role=radio                name='QWS1FL' bid=24 [clickable, checked=false]
+
+  AFTER CLICKING: role=button name='Submit' bid=27
+  done=True, success=False
+
+  --- seed=1 ---
+  GOAL: Select Ycj0QW and click Submit.
+  QUOTED TARGETS: []
+  COMMA TARGETS: ['Ycj0QW and click Submit']
+  ELEMENTS (13):
+    [0] role=button               name='Submit' bid=36 [clickable]
+    [1] role=LabelText            name='' bid=17 [clickable]
+    [2] role=LabelText            name='' bid=20 [clickable]
+    [3] role=LabelText            name='' bid=23 [clickable]
+    [4] role=LabelText            name='' bid=26 [clickable]
+    [5] role=LabelText            name='' bid=29 [clickable]
+    [6] role=LabelText            name='' bid=32 [clickable]
+    [7] role=radio                name='Jc' bid=18 [clickable, checked=false]
+    [8] role=radio                name='Ps' bid=21 [clickable, checked=false]
+    [9] role=radio                name='WcIqnXM' bid=24 [clickable, checked=false]
+    [10] role=radio                name='Ycj0QW' bid=27 [clickable, checked=false]
+    [11] role=radio                name='zMtb1E' bid=30 [clickable, checked=false]
+    [12] role=radio                name='J6cyc' bid=33 [clickable, checked=false]
+
+  AFTER CLICKING: role=button name='Submit' bid=36
+  done=True, success=False
+
+  --- seed=2 ---
+  GOAL: Select CA9b and click Submit.
+  QUOTED TARGETS: []
+  COMMA TARGETS: ['CA9b and click Submit']
+  ELEMENTS (7):
+    [0] role=button               name='Submit' bid=27 [clickable]
+    [1] role=LabelText            name='' bid=17 [clickable]
+    [2] role=LabelText            name='' bid=20 [clickable]
+    [3] role=LabelText            name='' bid=23 [clickable]
+    [4] role=radio                name='CA9b' bid=18 [clickable, checked=false]
+    [5] role=radio                name='fUR' bid=21 [clickable, checked=false]
+    [6] role=radio                name='Pj1ucUH' bid=24 [clickable, checked=false]
+
+  AFTER CLICKING: role=button name='Submit' bid=27
+  done=True, success=False
+
+
+============================================================
+DIAGNOSING: click-collapsible
+============================================================
+
+  --- seed=0 ---
+  GOAL: Expand the section below and click submit.
+  QUOTED TARGETS: []
+  COMMA TARGETS: ['submit']
+  ELEMENTS (3):
+    [0] role=tab                  name='Section #11' bid=16 [clickable, selected=False, expanded=False]
+    [1] role=tab                  name=' Submit' bid=19 [clickable, selected=False, expanded=False]
+    [2] role=button               name='Submit' bid=22 [clickable]
+
+  AFTER CLICKING: role=tab name='Section #11' bid=16
+  done=False, success=False
+  No new elements appeared (total=3)
+
+  --- seed=1 ---
+  GOAL: Expand the section below and click submit.
+  QUOTED TARGETS: []
+  COMMA TARGETS: ['submit']
+  ELEMENTS (3):
+    [0] role=tab                  name='Section #46' bid=16 [clickable, selected=False, expanded=False]
+    [1] role=tab                  name=' Submit' bid=19 [clickable, selected=False, expanded=False]
+    [2] role=button               name='Submit' bid=22 [clickable]
+
+  AFTER CLICKING: role=tab name='Section #46' bid=16
+  done=False, success=False
+  No new elements appeared (total=3)
+
+  --- seed=2 ---
+  GOAL: Expand the section below and click submit.
+  QUOTED TARGETS: []
+  COMMA TARGETS: ['submit']
+  ELEMENTS (3):
+    [0] role=tab                  name='Section #11' bid=16 [clickable, selected=False, expanded=False]
+    [1] role=tab                  name=' Submit' bid=19 [clickable, selected=False, expanded=False]
+    [2] role=button               name='Submit' bid=22 [clickable]
+
+  AFTER CLICKING: role=tab name='Section #11' bid=16
+  done=False, success=False
+  No new elements appeared (total=3)
+
+
+============================================================
+DIAGNOSING: social-media
+============================================================
+
+  --- seed=0 ---
+  GOAL: For the user @aenean, click on the "Share via DM" button.
+  QUOTED TARGETS: ['Share via DM']
+  COMMA TARGETS: ['on the "Share via DM" button']
+  ELEMENTS (8):
+    [0] role=image                name='' bid=21 [clickable]
+    [1] role=image                name='' bid=22 [clickable]
+    [2] role=image                name='' bid=23 [clickable]
+    [3] role=image                name='' bid=41 [clickable]
+    [4] role=image                name='' bid=42 [clickable]
+    [5] role=image                name='' bid=43 [clickable]
+    [6] role=image                name='' bid=25 [clickable]
+    [7] role=image                name='' bid=45 [clickable]
+
+  AFTER CLICKING: role=image name='' bid=21
+  done=False, success=False
+  No new elements appeared (total=8)
+
+  --- seed=1 ---
+  GOAL: For the user @alan, click on the "Copy link to Tweet" button.
+  QUOTED TARGETS: ['Copy link to Tweet']
+  COMMA TARGETS: ['on the "Copy link to Tweet" button']
+  ELEMENTS (8):
+    [0] role=image                name='' bid=21 [clickable]
+    [1] role=image                name='' bid=22 [clickable]
+    [2] role=image                name='' bid=23 [clickable]
+    [3] role=image                name='' bid=41 [clickable]
+    [4] role=image                name='' bid=42 [clickable]
+    [5] role=image                name='' bid=43 [clickable]
+    [6] role=image                name='' bid=25 [clickable]
+    [7] role=image                name='' bid=45 [clickable]
+
+  AFTER CLICKING: role=image name='' bid=21
+  done=False, success=False
+  No new elements appeared (total=8)
+
+  --- seed=2 ---
+  GOAL: For the user @rex, click on the "Reply" button.
+  QUOTED TARGETS: ['Reply']
+  COMMA TARGETS: ['on the "Reply" button']
+  ELEMENTS (8):
+    [0] role=image                name='' bid=21 [clickable]
+    [1] role=image                name='' bid=22 [clickable]
+    [2] role=image                name='' bid=23 [clickable]
+    [3] role=image                name='' bid=41 [clickable]
+    [4] role=image                name='' bid=42 [clickable]
+    [5] role=image                name='' bid=43 [clickable]
+    [6] role=image                name='' bid=25 [clickable]
+    [7] role=image                name='' bid=45 [clickable]
+
+  AFTER CLICKING: role=image name='' bid=21
+  done=False, success=False
+  No new elements appeared (total=8)
+

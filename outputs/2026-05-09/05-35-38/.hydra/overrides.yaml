@@ -1,0 +1,15 @@
+- use_curriculum=true
+- use_reward_fusion=true
+- use_hierarchy=true
+- use_llm=true
+- seed=42
+- run_name=full_v4_qwen3
+- ppo.total_env_steps=50000
+- ppo.rollout_size=128
+- ppo.mini_batch_size=32
+- executor.encoder_mode=deberta
+- env.max_steps_per_episode=20
+- llm.model_name=/models/Qwen3-8B
+- llm.attn_implementation=eager
+- n_parallel_envs=1
+- env.headless=true

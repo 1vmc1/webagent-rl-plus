@@ -1,0 +1,12 @@
+- use_llm=true
+- env.headless=false
+- ppo.total_env_steps=50000
+- ppo.rollout_size=32
+- ppo.ppo_epochs=1
+- ppo.entropy_coeff=0.25
+- ppo.learning_rate=3.0e-5
+- ppo.mini_batch_size=8
+- ppo.clip_epsilon=0.1
+- logging.log_every_n_iters=1
+- llm.model_name=/models/Qwen2.5-7B-Instruct
+- llm.attn_implementation=eager

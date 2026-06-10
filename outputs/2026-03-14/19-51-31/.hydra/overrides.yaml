@@ -1,0 +1,3 @@
+- seed=1
+- run_name=full_s1
+- ppo.total_env_steps=500

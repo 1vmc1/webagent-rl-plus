@@ -1,0 +1,12 @@
+- use_curriculum=true
+- use_reward_fusion=true
+- use_hierarchy=true
+- use_llm=true
+- seed=42
+- run_name=full_v2_s42
+- ppo.total_env_steps=50000
+- llm.model_name=/models/Qwen2.5-7B-Instruct
+- llm.attn_implementation=eager
+- n_parallel_envs=1
+- env.headless=true
+- ppo.mini_batch_size=8

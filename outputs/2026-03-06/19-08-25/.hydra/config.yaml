@@ -1,0 +1,70 @@
+seed: 42
+use_llm: false
+llm:
+  model_name: Qwen/Qwen2.5-7B-Instruct
+  dtype: bfloat16
+  device_map: cuda:0
+  attn_implementation: flash_attention_2
+  max_new_tokens: 256
+  temperature: 0.2
+  planner_call_freq: 5
+  kl_penalty_coeff: 0.05
+  prompt_cache_size: 64
+env:
+  browser: chromium
+  headless: false
+  viewport_width: 1280
+  viewport_height: 720
+  max_steps_per_episode: 30
+  dom_max_tokens: 512
+  dom_candidates_k: 64
+  screenshot_on_step: false
+  n_parallel_envs: 4
+  step_timeout_s: 10
+  benchmark: miniwob
+reward:
+  w_orm: 0.5
+  w_dom: 0.3
+  w_waypoint: 0.2
+  penalty_repeat: -0.05
+  penalty_timeout: -0.2
+  waypoint_bonus: 0.1
+  orm_threshold_partial: 0.4
+  orm_threshold_full: 0.8
+curriculum:
+  alpha: 0.4
+  beta: 0.4
+  gamma: 0.2
+  task_pool_size: 200
+  min_psucc_threshold: 0.05
+  max_psucc_threshold: 0.95
+  update_freq: 10
+  uncertainty_window: 20
+  db_path: curriculum.db
+ppo:
+  learning_rate: 0.0003
+  clip_epsilon: 0.2
+  gamma: 0.99
+  gae_lambda: 0.95
+  ppo_epochs: 4
+  rollout_size: 32
+  mini_batch_size: 64
+  entropy_coeff: 0.01
+  value_loss_coeff: 0.5
+  max_grad_norm: 0.5
+  total_env_steps: 2000
+  checkpoint_every_n_iters: 50
+  checkpoint_dir: checkpoints
+executor:
+  dom_embed_dim: 768
+  hidden_dim: 512
+  n_action_types: 4
+  dom_encoder_model: microsoft/deberta-v3-small
+  dom_encoder_device: cuda:0
+logging:
+  use_wandb: false
+  wandb_project: webagent_rl_plus
+  wandb_entity: null
+  log_every_n_iters: 2
+  eval_every_n_iters: 50
+  eval_n_tasks: 50

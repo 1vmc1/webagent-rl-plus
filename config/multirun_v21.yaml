@@ -1,0 +1,101 @@
+# config/multirun_v21.yaml — v21: fixed hyperparams aligned with ТЗ v20
+# CRITICAL FIXES vs v11:
+#   learning_rate: 5e-6 (was 3e-5 — way too high, caused instability)
+#   clip_epsilon: 0.15 (was 0.1)
+#   gamma: 0.95 (was 0.99 — too high for short MiniWob episodes)
+#   ppo_epochs: 3 (was 1 — undertraining)
+#   rollout_size: 64 (was 32)
+#   entropy_coeff: 0.15 (was 0.25 — too exploratory)
+#   kl_penalty_coeff: 0.15 (was 0.05 — too weak for anti-forgetting)
+
+seed: 42
+run_name: null
+sft_checkpoint: null
+use_curriculum: true
+use_reward_fusion: true
+use_hierarchy: true
+
+use_llm: true
+llm:
+  model_name: "/models/Qwen3-8B"
+  attn_implementation: "eager"
+  dtype: "bfloat16"
+  device_map: "cuda:0"
+  max_new_tokens: 256
+  planner_call_freq: 10          # v21: less frequent planner calls (was 5)
+  kl_penalty_coeff: 0.15         # v21: aligned with code (was 0.05)
+  prompt_cache_size: 64
+  enable_thinking: false          # v21: thinking off during PPO (too slow)
+
+env:
+  browser: "chromium"
+  headless: true
+  viewport_width: 1280
+  viewport_height: 720
+  max_steps_per_episode: 20
+  dom_max_tokens: 512
+  dom_candidates_k: 64
+  screenshot_on_step: false
+  step_timeout_s: 10              # v21.1: back to 10 (5 caused Page.goto timeouts)
+
+n_parallel_envs: 1
+
+reward:
+  w_orm: 0.5
+  w_dom: 0.3
+  w_waypoint: 0.2
+  penalty_repeat: -0.05
+  penalty_timeout: -0.2
+  waypoint_bonus: 0.05            # v21: dense waypoint reward
+  orm_threshold_partial: 0.4
+  orm_threshold_full: 0.8
+
+curriculum:
+  alpha: 0.4
+  beta: 0.4
+  gamma: 0.2
+  task_pool_size: 200
+  min_psucc_threshold: 0.05
+  max_psucc_threshold: 0.95
+  update_freq: 10
+  uncertainty_window: 20
+  db_path: "curriculum.db"
+
+ppo:
+  learning_rate: 5.0e-6           # v21: FIXED (was 3e-5)
+  value_learning_rate: 5.0e-6     # v21: separate, equal to actor (was 0.5x)
+  clip_epsilon: 0.15              # v21: FIXED (was 0.1)
+  gamma: 0.95                     # v21: FIXED (was 0.99)
+  gae_lambda: 0.95
+  ppo_epochs: 3                   # v21: FIXED (was 1)
+  rollout_size: 64                # v21: FIXED (was 32)
+  mini_batch_size: 8
+  entropy_coeff: 0.15             # v21: FIXED (was 0.25)
+  entropy_coeff_end: 0.03         # v21: FIXED (was 0.01)
+  value_loss_coeff: 0.5
+  max_grad_norm: 0.5
+  total_env_steps: 50000
+  checkpoint_every_n_iters: 50    # v21: more frequent saves (was 100)
+  checkpoint_dir: "checkpoints"
+  replay_fraction: 0.2            # v21: phase replay fraction
+  sil_weight: 0.1                 # v21: SIL loss coefficient
+  bc_replay_weight: 0.3           # v21: BC replay loss coefficient
+
+executor:
+  dom_embed_dim: 768
+  hidden_dim: 256
+  n_action_types: 4
+  dom_encoder_model: "microsoft/deberta-v3-small"
+  dom_encoder_device: "cuda:0"
+  encoder_mode: "deberta"
+
+popart:
+  beta: 5.0e-4                    # v21: faster adaptation (was 3e-4)
+  n_tasks: 28
+
+logging:
+  use_wandb: false
+  wandb_project: "webagent_rl_plus"
+  log_every_n_iters: 1
+  eval_every_n_iters: 50
+  eval_n_tasks: 50

@@ -1,0 +1,2 @@
+- run_name=v25a
+- sft_checkpoint=/workspace/webagent_rl_plus/outputs/sft_v5.pt

@@ -1,0 +1,97 @@
+# docker-compose.yml
+# WebAgent-RL+ — полный стек для обучения
+#
+# Запуск:
+#   docker compose up --build                        # первый раз
+#   docker compose up                                # последующие запуски
+#   docker compose up -d                             # в фоне
+#
+# Только MiniWob-сервер (для отладки):
+#   docker compose up miniwob-server
+#
+# Только агент (если сервер уже запущен):
+#   docker compose up agent
+#
+# С GPU (RTX 5060 Ti):
+#   docker compose --profile gpu up
+#
+# Просмотр логов агента:
+#   docker compose logs -f agent
+#
+# Остановка:
+#   docker compose down
+
+services:
+
+  miniwob-server:
+    build:
+      context: ./docker/miniwob_server
+      dockerfile: Dockerfile
+    container_name: miniwob_server
+    ports:
+      - "8082:8080"
+      - "5903:5900"   # VNC клиент (например TigerVNC)
+      - "6083:6080"   # noVNC — браузер
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://localhost:8080/miniwob/html/miniwob/click-button.html')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+    restart: unless-stopped
+    networks:
+      - webagent_net
+
+  agent:
+    build:
+      context: .
+      dockerfile: ./docker/agent/Dockerfile
+    container_name: webagent_rl_plus
+    depends_on:
+      miniwob-server:
+        condition: service_healthy
+    environment:
+      - MINIWOB_URL=http://miniwob-server:8080/miniwob/html/miniwob/
+      - PYTHONPATH=/workspace
+      - CUDA_VISIBLE_DEVICES=0
+      - WANDB_API_KEY=${WANDB_API_KEY:-}
+      - PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True,max_split_size_mb:512
+      - CUDA_LAUNCH_BLOCKING=1
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./checkpoints:/workspace/webagent_rl_plus/checkpoints
+      - ./outputs:/workspace/webagent_rl_plus/outputs
+      - C:\DIPLOM\models:/models
+    ports:
+      - "5901:5900"
+      - "6081:6080"
+    command: >
+      python train_miniwob.py
+      use_llm=true
+      env.headless=false
+      ppo.total_env_steps=50000
+      ppo.rollout_size=32
+      ppo.ppo_epochs=1
+      ppo.entropy_coeff=0.25
+      ppo.learning_rate=3.0e-5
+      ppo.mini_batch_size=8
+      ppo.clip_epsilon=0.1
+      logging.log_every_n_iters=1
+      llm.model_name=/models/Qwen2.5-7B-Instruct
+      llm.attn_implementation=eager
+
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    networks:
+      - webagent_net
+    restart: on-failure
+
+networks:
+  webagent_net:
+    driver: bridge

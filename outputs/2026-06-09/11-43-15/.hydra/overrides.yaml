@@ -1,0 +1,10 @@
+- run_name=baseline_s3
+- n_parallel_envs=1
+- ppo.total_env_steps=50000
+- curriculum.db_path=outputs/curr_baseline_s3.db
+- llm.model_name=/models/Qwen2.5-7B-Instruct
+- seed=3
+- use_curriculum=false
+- use_reward_fusion=false
+- use_hierarchy=false
+- use_llm=false

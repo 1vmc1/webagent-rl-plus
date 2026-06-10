@@ -1,0 +1,3 @@
+- env.headless=false
+- env.n_parallel_envs=1
+- ppo.total_env_steps=200

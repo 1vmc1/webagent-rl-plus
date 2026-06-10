@@ -1,0 +1,4 @@
+- env.headless=true
+- ppo.total_env_steps=500000
+- ppo.rollout_size=64
+- logging.log_every_n_iters=10

@@ -1,0 +1,81 @@
+seed: 42
+run_name: v25d
+sft_checkpoint: /workspace/webagent_rl_plus/outputs/sft_v5.pt
+use_curriculum: true
+use_reward_fusion: true
+use_hierarchy: true
+use_llm: true
+llm:
+  model_name: /models/Qwen3-8B
+  attn_implementation: eager
+  dtype: bfloat16
+  device_map: cuda:0
+  enable_thinking: false
+  max_new_tokens: 64
+  planner_call_freq: 5
+  kl_penalty_coeff: 0.05
+  prompt_cache_size: 64
+env:
+  browser: chromium
+  headless: true
+  viewport_width: 1280
+  viewport_height: 720
+  max_steps_per_episode: 20
+  dom_max_tokens: 768
+  dom_candidates_k: 64
+  policy_max_elems: 48
+  screenshot_on_step: false
+  step_timeout_s: 10
+n_parallel_envs: 4
+reward:
+  w_orm: 0.5
+  w_dom: 0.3
+  w_waypoint: 0.2
+  penalty_repeat: -0.05
+  penalty_timeout: -0.2
+  waypoint_bonus: 0.1
+  orm_threshold_partial: 0.4
+  orm_threshold_full: 0.8
+curriculum:
+  alpha: 0.4
+  beta: 0.4
+  gamma: 0.2
+  task_pool_size: 200
+  min_psucc_threshold: 0.05
+  max_psucc_threshold: 0.95
+  update_freq: 10
+  uncertainty_window: 20
+  db_path: curriculum.db
+ppo:
+  kl_penalty_coeff: 0.05
+  learning_rate: 3.0e-05
+  clip_epsilon: 0.1
+  gamma: 0.99
+  gae_lambda: 0.95
+  ppo_epochs: 3
+  rollout_size: 96
+  mini_batch_size: 32
+  entropy_coeff: 0.02
+  entropy_coeff_end: 0.002
+  entropy_anneal_iters: 100
+  value_loss_coeff: 0.5
+  max_grad_norm: 0.5
+  total_env_steps: 50000
+  checkpoint_every_n_iters: 25
+  keep_last_checkpoints: 3
+  checkpoint_dir: checkpoints
+executor:
+  dom_embed_dim: 768
+  hidden_dim: 256
+  n_action_types: 4
+  dom_encoder_model: microsoft/deberta-v3-small
+  dom_encoder_device: cuda:0
+  encoder_mode: deberta
+  encoder_unfreeze_layers: 0
+  encoder_lr_scale: 0.1
+logging:
+  use_wandb: false
+  wandb_project: webagent_rl_plus
+  log_every_n_iters: 1
+  eval_every_n_iters: 50
+  eval_n_tasks: 50

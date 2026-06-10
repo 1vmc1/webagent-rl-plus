@@ -1,0 +1,10 @@
+- run_name=no_rf_s1
+- n_parallel_envs=1
+- ppo.total_env_steps=50000
+- curriculum.db_path=outputs/curr_no_rf_s1.db
+- llm.model_name=/models/Qwen2.5-7B-Instruct
+- seed=1
+- use_curriculum=true
+- use_reward_fusion=false
+- use_hierarchy=true
+- use_llm=true

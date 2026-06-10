@@ -1,0 +1,13 @@
+- use_curriculum=true
+- use_reward_fusion=true
+- use_hierarchy=true
+- use_llm=true
+- seed=42
+- run_name=full_v14
+- sft_checkpoint=outputs/sft_v14.pt
+- ppo.total_env_steps=50000
+- ppo.learning_rate=1e-6
+- ppo.clip_epsilon=0.05
+- ppo.ppo_epochs=1
+- n_parallel_envs=1
+- env.headless=true

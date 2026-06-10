@@ -1,0 +1,8 @@
+# Установить зависимости (один раз)
+pip install pandas matplotlib seaborn
+
+# Один run — 3 графика (success, reward, entropy)
+python plot_metrics.py metrics.csv
+
+# Ablation study — сравнение нескольких runs
+python plot_metrics.py full.csv no_curr.csv no_rf.csv no_hier.csv baseline.csv

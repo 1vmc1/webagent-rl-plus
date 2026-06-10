@@ -1,0 +1,12 @@
+iteration,env_steps,reward,success_pct,policy_loss,value_loss,entropy,task,phase,replay_size
+251,24098,-0.1900,0.00,-0.0031,0.1003,2.1851,click-button-sequence,3,47
+252,24205,-0.1100,0.00,0.0021,0.0882,2.3420,"enter-text,click-checkboxes",3,79
+253,24292,0.1175,25.00,0.0008,0.0645,2.7644,"click-tab-2,click-widget,social-media",3,114
+254,24391,0.0975,25.00,-0.0053,0.0668,2.8248,"enter-text,click-checkboxes-soft,click-widget",3,147
+255,24485,-0.2900,0.00,0.0023,0.0831,2.6094,click-checkboxes-soft,3,183
+256,24580,-0.1700,0.00,-0.0006,0.0884,2.6360,click-tab-2,3,219
+257,24673,0.3450,50.00,0.0012,0.0944,2.5519,"click-link,enter-text",3,258
+258,24791,0.3325,50.00,-0.0021,0.0736,2.4518,"click-widget,click-checkboxes-soft,navigate-tree",3,303
+259,24888,0.2033,33.33,-0.0015,0.0679,2.6954,"click-checkboxes-soft,click-button,login-user",3,314
+260,24961,-0.1900,0.00,-0.0021,0.0714,2.7619,click-option,3,341
+261,25066,0.7600,100.00,-0.0022,0.0796,2.6242,click-checkboxes,3,394

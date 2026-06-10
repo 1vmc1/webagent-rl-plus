@@ -1,0 +1,8 @@
+- seed=1
+- +run_name=webarena_shopping_10k
+- use_llm=true
+- llm.model_name=/models/Qwen3-8B
+- llm.attn_implementation=eager
+- ppo.total_env_steps=10000
+- ppo.checkpoint_every_n_iters=50
+- logging.log_every_n_iters=5

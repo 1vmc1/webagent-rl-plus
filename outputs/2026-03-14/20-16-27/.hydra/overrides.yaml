@@ -1,0 +1,5 @@
+- seed=1
+- +run_name=llm_test
+- use_llm=true
+- ppo.total_env_steps=300
+- n_parallel_envs=1

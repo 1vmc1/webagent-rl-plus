@@ -1,0 +1,8 @@
+- seed=1
+- +run_name=webarena_llm_test
+- use_llm=true
+- llm.model_name=/models/Qwen2.5-7B-Instruct
+- llm.attn_implementation=eager
+- ppo.total_env_steps=500
+- ppo.rollout_size=16
+- logging.log_every_n_iters=1

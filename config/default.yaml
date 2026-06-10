@@ -1,0 +1,91 @@
+# config/default.yaml
+# WebAgent-RL+ — базовая конфигурация для RTX 5060 Ti 16GB / 32GB RAM / 8 CPU
+
+# ─── Воспроизводимость ────────────────────────────────────────────────────────
+seed: 42
+use_curriculum: true
+use_reward_fusion: true
+use_hierarchy: true
+
+# ─── LLM-планер ───────────────────────────────────────────────────────────────
+use_llm: false                        # true → загружает Qwen2.5-7B через HuggingFace
+llm:
+  model_name: "Qwen/Qwen2.5-7B-Instruct"
+  dtype: "bfloat16"
+  device_map: "cuda:0"
+  attn_implementation: "flash_attention_2"
+  max_new_tokens: 256
+  temperature: 0.2
+  planner_call_freq: 5               # вызывать планер каждые N шагов исполнителя
+  kl_penalty_coeff: 0.05
+  prompt_cache_size: 64
+
+# ─── Браузерная среда ─────────────────────────────────────────────────────────
+env:
+  browser: "chromium"
+  headless: true
+  viewport_width: 1280
+  viewport_height: 720
+  max_steps_per_episode: 30
+  dom_max_tokens: 512
+  dom_candidates_k: 64
+  screenshot_on_step: false
+  n_parallel_envs: 4
+  step_timeout_s: 10
+  benchmark: "miniwob"               # "miniwob" | "webarena_lite"
+
+# ─── Вознаграждение ───────────────────────────────────────────────────────────
+reward:
+  w_orm: 0.5
+  w_dom: 0.3
+  w_waypoint: 0.2
+  penalty_repeat: -0.05
+  penalty_timeout: -0.2
+  waypoint_bonus: 0.1
+  orm_threshold_partial: 0.4
+  orm_threshold_full: 0.8
+
+# ─── Куррикулум ───────────────────────────────────────────────────────────────
+curriculum:
+  alpha: 0.4                         # вес неопределённости критика
+  beta: 0.4                          # вес «близости к 50%»
+  gamma: 0.2                         # вес новизны задачи
+  task_pool_size: 200
+  min_psucc_threshold: 0.05
+  max_psucc_threshold: 0.95
+  update_freq: 10                    # обновлять веса каждые N эпизодов
+  uncertainty_window: 20
+  db_path: "curriculum.db"
+
+# ─── PPO / обучение политики ──────────────────────────────────────────────────
+ppo:
+  learning_rate: 3.0e-4
+  clip_epsilon: 0.2
+  gamma: 0.99
+  gae_lambda: 0.95
+  ppo_epochs: 4
+  rollout_size: 512
+  mini_batch_size: 64
+  entropy_coeff: 0.01
+  value_loss_coeff: 0.5
+  max_grad_norm: 0.5
+  total_env_steps: 500000
+  checkpoint_every_n_iters: 50
+  checkpoint_dir: "checkpoints"
+
+# ─── Политика исполнителя ─────────────────────────────────────────────────────
+executor:
+  dom_embed_dim: 768                 # выход DeBERTa-v3-small
+  hidden_dim: 512                    # GRU hidden size
+  n_action_types: 4                  # click | type | scroll | none
+  dom_encoder_model: "microsoft/deberta-v3-small"
+  dom_encoder_device: "cuda:0"
+
+# ─── Логирование ─────────────────────────────────────────────────────────────
+logging:
+  use_wandb: false                   # true → логировать в Weights & Biases
+  wandb_project: "webagent_rl_plus"
+  wandb_entity: null
+  log_every_n_iters: 10
+  eval_every_n_iters: 50
+  eval_n_tasks: 50

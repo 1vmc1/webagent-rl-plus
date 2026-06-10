@@ -1,0 +1,5 @@
+iteration,env_steps,reward,success_pct,policy_loss,value_loss,entropy,task,phase,replay_size
+1,96,-0.0200,0.00,-0.0000,0.1834,2.4781,login-user,1,46
+2,193,1.0600,100.00,-0.0082,0.2056,2.3645,enter-text,1,103
+3,288,-0.1000,0.00,0.0010,0.1634,2.3587,click-link,1,145
+4,384,-0.1100,0.00,-0.0039,0.1614,2.2950,click-button-sequence,1,190

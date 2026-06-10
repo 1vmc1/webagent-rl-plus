@@ -1,0 +1,6 @@
+iteration,env_steps,reward,success_pct,policy_loss,value_loss,entropy,task
+1,128,0.2194,26.32,0.0125,0.0842,2.9271,click-button-sequence
+2,256,0.3312,40.26,0.0073,0.1262,3.0722,click-dialog
+3,391,0.3462,42.11,0.0288,0.1185,3.0099,click-checkboxes-soft
+4,521,0.3445,42.19,0.0122,0.0986,3.0917,click-checkboxes-soft
+5,643,0.3140,38.28,0.0454,0.0733,3.0990,click-dialog
